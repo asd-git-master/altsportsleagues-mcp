@@ -1,0 +1,30 @@
+{
+  "name": "altsportsleagues-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AltSportsLeagues — league discovery, valuation, market intelligence for AI agents and sportsbooks",
+  "bin": {
+    "altsportsleagues-mcp": "bin/cli.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "altsportsleagues",
+    "sports",
+    "leagues",
+    "valuation",
+    "discovery",
+    "ai",
+    "claude",
+    "cursor"
+  ],
+  "author": "AltSportsLeagues",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/asd-git-master/altsportsleagues-mcp.git"
+  },
+  "homepage": "https://github.com/asd-git-master/altsportsleagues-mcp",
+  "engines": {
+    "node": ">=18"
+  }
+}

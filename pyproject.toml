@@ -1,0 +1,25 @@
+[project]
+name = "altsportsleagues-mcp"
+version = "1.0.0"
+description = "MCP server for AltSportsLeagues — league discovery, valuation, market intelligence for AI agents and sportsbooks"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "httpx>=0.24.0",
+    "python-dotenv>=1.0.0",
+    "supabase>=2.0.0",
+]
+keywords = ["mcp", "altsportsleagues", "sports", "leagues", "valuation", "discovery"]
+
+[project.urls]
+Homepage = "https://github.com/asd-git-master/altsportsleagues-mcp"
+Repository = "https://github.com/asd-git-master/altsportsleagues-mcp"
+
+[project.scripts]
+altsportsleagues-mcp = "altsportsleagues_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

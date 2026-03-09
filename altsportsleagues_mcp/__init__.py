@@ -1,0 +1,1 @@
+"""AltSportsLeagues MCP Server"""
